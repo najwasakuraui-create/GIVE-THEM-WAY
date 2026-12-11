@@ -1,0 +1,229 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 30px;
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-family: 'Poppins', sans-serif;
+    background-image: url("bg.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    color: #222;
+}
+
+/* MAIN CONTAINER */
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0;
+    padding: 24px 36px;
+    background: #0C6B51;
+
+    border: 4px solid #F8FCFE;
+    border-radius: 12px;
+}
+
+/* MAIN LAYOUT */
+
+.page-layout {
+    display: grid;
+    grid-template-columns: 0.73fr 1fr;
+    gap: 40px;
+    align-items: stretch;
+}
+
+/* LEFT: CAMERA */
+
+.camera-section {
+    background: #585858;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-width: 0;
+
+    outline: 4px dashed #F8FCFE;
+    outline-offset: -10px;
+}
+
+.camera-box {
+    width: 100%;
+    max-width: 400px;
+    margin: 0 auto 20px;
+    background: #222;
+    overflow: hidden;
+}
+
+canvas {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.controls {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+button {
+    padding: 12px 20px;
+    border: 1px solid #F8FCFE;
+    border-radius: 8px;
+    cursor: pointer;
+    background: #F8FCFE;
+    color: #585858;
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    transition: 0.2s ease;
+}
+
+button:hover:not(:disabled) {
+    background: #e2e8f0;
+}
+
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* DETECTED POSE */
+
+.result {
+    width: 100%;
+    margin-top: 20px;
+    padding: 16px;
+    background: white;
+    border-radius: 10px;
+    text-align: left;
+}
+
+.result h2 {
+    margin-top: 0;
+    font-size: 18px;
+}
+
+#currentPose {
+    font-size: 22px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.prediction-row {
+    margin: 12px 0;
+}
+
+.prediction-label {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 5px;
+    gap: 10px;
+}
+
+.bar-background {
+    height: 12px;
+    background: #e5e7eb;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.bar-fill {
+    height: 100%;
+    width: 0%;
+    background: #2563eb;
+}
+
+#status {
+    margin: 16px 0 0;
+    color: #222;
+    text-align: center;
+    font-size: 14px;
+}
+
+/* RIGHT: GAME AND TUTORIAL */
+
+.game-section {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    min-width: 0;
+}
+
+/* GODOT GAME */
+
+.game-box {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    background: #222;
+    overflow: hidden;
+
+    border: 3px solid #F8FCFE;
+    border-radius: 8px;
+}
+
+.game-box iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+/* TUTORIAL IMAGE */
+
+.tutorial-box {
+    width: 100%;
+    flex: 1;
+    min-height: 150px;
+    background: transparent;
+    overflow: hidden;
+}
+
+.tutorial-box img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+    body {
+        padding: 12px;
+    }
+
+    .container {
+        padding: 16px;
+    }
+
+    .page-layout {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .camera-section {
+        padding: 20px;
+    }
+
+    .camera-box {
+        max-width: 400px;
+    }
+
+    .game-section {
+        width: 100%;
+    }
+}

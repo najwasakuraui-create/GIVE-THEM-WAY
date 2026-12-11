@@ -1,0 +1,243 @@
+[gd_scene format=3 uid="uid://b534v2cwgtw7t"]
+
+[ext_resource type="Script" uid="uid://bfeh4x8k0jyas" path="res://main.gd" id="1_ig7tw"]
+[ext_resource type="Texture2D" uid="uid://bao0we1qmnqwv" path="res://image/road/road.png" id="2_0xm2m"]
+[ext_resource type="Texture2D" uid="uid://bnwsolqpcyfxg" path="res://image/additional/sky.png" id="2_7mycd"]
+[ext_resource type="Texture2D" uid="uid://b3gb87r6o8y2" path="res://image/additional/pohon1.png" id="3_272bh"]
+[ext_resource type="Texture2D" uid="uid://pe8y58mbmqmo" path="res://image/car/mobil.png" id="3_h2yge"]
+[ext_resource type="Texture2D" uid="uid://ctr2utrb43881" path="res://image/additional/pohon2.png" id="4_4c57u"]
+[ext_resource type="Texture2D" uid="uid://ds4mebi2vc7bs" path="res://image/pedestrian/pedestrian1.png" id="4_lquwl"]
+[ext_resource type="Texture2D" uid="uid://drvr867tta4in" path="res://image/additional/lampu merah.png" id="4_yaehf"]
+[ext_resource type="Texture2D" uid="uid://dv31uyajofci" path="res://image/road/stopping border.png" id="5_5vw27"]
+[ext_resource type="Texture2D" uid="uid://cip7hyiu1x43a" path="res://image/pedestrian/pedestrian2.png" id="5_7mycd"]
+[ext_resource type="Texture2D" uid="uid://clnh0bl3g2vde" path="res://image/additional/pohon3.png" id="5_efxa6"]
+[ext_resource type="Texture2D" uid="uid://cdy14lfr5cld8" path="res://image/additional/parking.png" id="6_2cqfq"]
+[ext_resource type="Texture2D" uid="uid://bwlcb41emxfvr" path="res://image/ui/intro-ui.png" id="10_efxa6"]
+[ext_resource type="Shader" uid="uid://d3xod00vmfic8" path="res://background_blur.gdshader" id="10_vivmo"]
+[ext_resource type="Texture2D" uid="uid://vd0m17fyuh4a" path="res://image/ui/game-over.png" id="11_dg77c"]
+[ext_resource type="Texture2D" uid="uid://c83i06dgtc5o4" path="res://image/pedestrian/pedestrian3.png" id="12_074og"]
+[ext_resource type="Texture2D" uid="uid://c77jgybh0o5s8" path="res://image/ui/button-retry-idle.png" id="12_ycdy4"]
+[ext_resource type="Texture2D" uid="uid://sf6ai8eldld4" path="res://image/ui/outro-ui.png" id="13_w48qg"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_2cqfq"]
+shader = ExtResource("10_vivmo")
+shader_parameter/blur_amount = 1.626000077235
+
+[node name="Main" type="Node2D" unique_id=83097556]
+script = ExtResource("1_ig7tw")
+
+[node name="BGSky" type="Sprite2D" parent="." unique_id=1602053944]
+position = Vector2(3358, 270)
+texture = ExtResource("2_7mycd")
+
+[node name="Pohon3" type="Sprite2D" parent="." unique_id=1111602949]
+position = Vector2(1733, 161.99998)
+scale = Vector2(1.715, 1.715)
+texture = ExtResource("3_272bh")
+
+[node name="LampuMerah1" type="Sprite2D" parent="." unique_id=257714708]
+position = Vector2(1263, 283.65085)
+scale = Vector2(0.41921383, 0.4192138)
+texture = ExtResource("4_yaehf")
+
+[node name="LampuMerah2" type="Sprite2D" parent="." unique_id=1639142442]
+position = Vector2(2110, 283.65085)
+scale = Vector2(0.41921383, 0.4192138)
+texture = ExtResource("4_yaehf")
+
+[node name="LampuMerah3" type="Sprite2D" parent="." unique_id=824549377]
+position = Vector2(2974, 283.65085)
+scale = Vector2(0.41921383, 0.4192138)
+texture = ExtResource("4_yaehf")
+
+[node name="Pohon1" type="Sprite2D" parent="." unique_id=392971655]
+position = Vector2(465, 161)
+scale = Vector2(1.715, 1.715)
+texture = ExtResource("3_272bh")
+
+[node name="Pohon2" type="Sprite2D" parent="." unique_id=1542580556]
+position = Vector2(1018, 160)
+scale = Vector2(1.715, 1.715)
+texture = ExtResource("4_4c57u")
+
+[node name="Pohon4" type="Sprite2D" parent="." unique_id=1211903411]
+position = Vector2(2308.0002, 252.32578)
+scale = Vector2(1.095364, 1.095364)
+texture = ExtResource("5_efxa6")
+
+[node name="Pohon5" type="Sprite2D" parent="." unique_id=749896536]
+position = Vector2(2753, 163)
+scale = Vector2(1.715, 1.715)
+texture = ExtResource("4_4c57u")
+
+[node name="ParkingSign" type="Sprite2D" parent="." unique_id=164701841]
+position = Vector2(3663.75, 279.93387)
+scale = Vector2(0.49507275, 0.49507278)
+texture = ExtResource("6_2cqfq")
+
+[node name="Road" type="Sprite2D" parent="." unique_id=1664172296]
+position = Vector2(2564, 477.00006)
+scale = Vector2(0.43749988, 0.4375)
+texture = ExtResource("2_0xm2m")
+
+[node name="CrossingArea" type="Node2D" parent="." unique_id=32111954]
+
+[node name="StopZone" type="ColorRect" parent="CrossingArea" unique_id=961894194]
+offset_left = 1169.0
+offset_top = 351.0
+offset_right = 1305.0
+offset_bottom = 602.0
+color = Color(1, 1, 1, 0)
+
+[node name="StopZoneSprite" type="Sprite2D" parent="CrossingArea/StopZone" unique_id=1213953061]
+position = Vector2(68, 125)
+texture = ExtResource("5_5vw27")
+
+[node name="StopZone2" type="ColorRect" parent="CrossingArea" unique_id=472409635]
+offset_left = 2030.0
+offset_top = 351.0
+offset_right = 2166.0
+offset_bottom = 602.0
+color = Color(1, 1, 1, 0)
+
+[node name="StopZoneSprite" type="Sprite2D" parent="CrossingArea/StopZone2" unique_id=1639967702]
+position = Vector2(68, 125)
+texture = ExtResource("5_5vw27")
+
+[node name="StopZone3" type="ColorRect" parent="CrossingArea" unique_id=254543261]
+offset_left = 2869.0
+offset_top = 351.0
+offset_right = 3005.0
+offset_bottom = 602.0
+color = Color(1, 1, 1, 0)
+
+[node name="StopZoneSprite" type="Sprite2D" parent="CrossingArea/StopZone3" unique_id=2097086003]
+position = Vector2(68, 125)
+texture = ExtResource("5_5vw27")
+
+[node name="FinalStopZone" type="ColorRect" parent="CrossingArea" unique_id=863307965]
+offset_left = 3531.0
+offset_top = 351.0
+offset_right = 3667.0
+offset_bottom = 602.0
+color = Color(1, 1, 1, 0)
+
+[node name="StopZoneSprite" type="Sprite2D" parent="CrossingArea/FinalStopZone" unique_id=934018814]
+position = Vector2(68, 125)
+texture = ExtResource("5_5vw27")
+
+[node name="FinishPoint" type="Marker2D" parent="CrossingArea" unique_id=319359699]
+
+[node name="Pedestrian" type="Node2D" parent="." unique_id=1393171127]
+
+[node name="Pedestrian1" type="Sprite2D" parent="Pedestrian" unique_id=2042004668]
+position = Vector2(1343, 322)
+scale = Vector2(0.45854992, 0.45854995)
+texture = ExtResource("4_lquwl")
+
+[node name="Pedestrian2" type="Sprite2D" parent="Pedestrian" unique_id=1008516156]
+position = Vector2(2282.75, 447.16812)
+scale = Vector2(0.5463768, 0.5463768)
+texture = ExtResource("5_7mycd")
+
+[node name="Pedestrian3" type="Sprite2D" parent="Pedestrian" unique_id=1818189988]
+position = Vector2(3109, 304)
+scale = Vector2(0.5463768, 0.5463768)
+texture = ExtResource("12_074og")
+
+[node name="BackBufferCopy" type="BackBufferCopy" parent="." unique_id=728587954]
+copy_mode = 2
+
+[node name="UI" type="CanvasLayer" parent="." unique_id=1441223372]
+
+[node name="IntroPanel" type="Control" parent="UI" unique_id=77509541]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="BlurBackground" type="ColorRect" parent="UI/IntroPanel" unique_id=1503858203]
+material = SubResource("ShaderMaterial_2cqfq")
+layout_mode = 0
+offset_right = 960.0
+offset_bottom = 540.0
+
+[node name="IntroImage" type="TextureRect" parent="UI/IntroPanel" unique_id=1570007228]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 214.0
+offset_top = 39.0
+offset_right = 722.0
+offset_bottom = 513.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("10_efxa6")
+
+[node name="GameOverPanel" type="Control" parent="UI" unique_id=1380247096]
+visible = false
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="BlurBackground" type="ColorRect" parent="UI/GameOverPanel" unique_id=855594770]
+material = SubResource("ShaderMaterial_2cqfq")
+layout_mode = 0
+offset_right = 960.0
+offset_bottom = 540.0
+
+[node name="GameOverImage" type="TextureRect" parent="UI/GameOverPanel" unique_id=1841319151]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("11_dg77c")
+
+[node name="RetryButton" type="Button" parent="UI/GameOverPanel" unique_id=1620062876]
+layout_mode = 0
+offset_left = 380.0
+offset_top = 378.0
+offset_right = 581.0
+offset_bottom = 464.0
+icon = ExtResource("12_ycdy4")
+flat = true
+
+[node name="OutroPanel" type="Control" parent="UI" unique_id=1341362616]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="BlurBackground" type="ColorRect" parent="UI/OutroPanel" unique_id=1235131393]
+material = SubResource("ShaderMaterial_2cqfq")
+layout_mode = 0
+offset_right = 960.0
+offset_bottom = 540.0
+
+[node name="OutroImage" type="TextureRect" parent="UI/OutroPanel" unique_id=2078970688]
+layout_mode = 0
+offset_right = 548.0
+offset_bottom = 514.0
+texture = ExtResource("13_w48qg")
+
+[node name="PoseInstruction" type="Control" parent="UI" unique_id=1850434499]
+layout_mode = 3
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -927.0
+offset_top = 30.0
+offset_right = -677.0
+offset_bottom = 210.0
+grow_horizontal = 0
+
+[node name="PoseImage" type="TextureRect" parent="UI/PoseInstruction" unique_id=71733796]
+layout_mode = 0
+offset_right = 90.0
+offset_bottom = 120.0
+
+[node name="Car" type="Sprite2D" parent="." unique_id=1855389002]
+position = Vector2(210.87155, 406.25)
+scale = Vector2(0.5275229, 0.5275229)
+texture = ExtResource("3_h2yge")
